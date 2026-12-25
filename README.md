@@ -35,3 +35,8 @@ library only.
   6/6 and held on a re-judge in changed order.
 - Final check before submitting: 155 characters, inside the
   under-159 gate, and the pending line still lands last.
+- Editor's pass (coordinator, 2026-12-25): the calendar-invite
+  mechanism is deliberately far from this morning's blackmail
+  mug -- timing first, mug voice second, office humor third,
+  per the brief. The entrypoint was rewritten to assert the
+  character gate before writing.

@@ -26,6 +26,7 @@ def main():
     path = os.path.join(folder, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as handle:
         handle.write(LINE)
+    # Brain cells accepted; the owner is still pending.
     print(f"invite delivered: {path} ({len(LINE)} chars)")
 
 
